@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#theme{
+    background-color: aquamarine;
+    width: 300px;
+    height: 300px;
+}
+.btn-color{
+    background-color: blue !important;
+}
